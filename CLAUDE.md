@@ -25,7 +25,20 @@ are used and overlapping ones don't collide.
    - Web app build → `Next.js` + `shadcn`/`material-ui` + `addyosmani` frontend.
    If two skills still tie, prefer the one from the higher-ranked source repo (see `repos.txt`).
 
-4. **State the plan before working.** Begin the reply with a short block:
+4. **Ask before building (big tasks / new features / new builds).** When the task is large —
+   building an app/site/tool, adding a feature, a design/restyle, a reverse-engineering job, or any
+   multi-step change — do **not** start blind. First surface the open questions the chosen skills care
+   about and ask them, then wait for answers. Pull the questions from what the skills need, e.g.:
+   - **Scope & goal:** what exactly should exist when done, and what's explicitly out of scope?
+   - **Stack & constraints:** framework/tools to use or avoid, existing code to fit into, deadlines.
+   - **Design/brand:** look & feel, references, brand colors/fonts, light/dark (design & animation skills).
+   - **Data & integrations:** APIs, keys, auth, databases, third-party services.
+   - **Target & authorization (RE/security):** confirm the target is owned or you're authorized to test it.
+   Ask the 2–5 questions that actually change the outcome — skip anything with an obvious default (say the
+   default and move on). For trivial or fully-specified tasks, skip the questions.
+
+5. **State the plan before working.** After questions are answered (or if none were needed), begin the
+   reply with a short block:
    ```
    Category: <category>
    Skills: <skill-a>, <skill-b>  (+ why each)
@@ -33,7 +46,7 @@ are used and overlapping ones don't collide.
    ```
    Then invoke the chosen skills and execute. Keep it brief — this is a lead-in, not an essay.
 
-5. **Security & RE skills are for authorized targets only** (your own apps, or systems you're permitted to
+6. **Security & RE skills are for authorized targets only** (your own apps, or systems you're permitted to
    test). If a task would use an offensive/RE skill against something unowned, stop and ask.
 
 ## Where things live
