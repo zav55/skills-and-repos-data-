@@ -16,6 +16,9 @@ Saved here so it survives Claude Code cloud-session resets.
 | `.claude/skills/` | ~966 skills that were turned on (de-duplicated across repos). Drop into `~/.claude/skills/`. |
 | `library/` | The full set: all skills from all 100 repos (~9,300 unique, ~19,000 files), organized by `owner_repo/`. |
 
+| `CLAUDE.md` | Operating procedure: check skills → plan → work. |
+| `SKILLS-INDEX.md` | All active skills grouped into 18 categories. |
+
 ## How to use it
 
 ### Turn on the curated active set
