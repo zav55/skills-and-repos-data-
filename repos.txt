@@ -98,3 +98,4 @@ rehan-remade/universal-modder
 diet103/claude-code-infrastructure-showcase
 revfactory/harness
 MengTo/Skills
+smartworldarafath/REA_Skill (added for reverse engineering)
