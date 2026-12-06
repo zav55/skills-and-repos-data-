@@ -13,14 +13,14 @@ Saved here so it survives Claude Code cloud-session resets.
 | `guides/frameworks-and-tools-explained.md` | The frameworks, libraries and install-and-run tools from the list, grouped by use. |
 | `CATALOG.tsv` | Searchable index of every skill: `name` ⇥ `source repo` ⇥ `description` ⇥ `path in library/`. |
 | `repos.txt` | The 100 source repositories (owner/name), in star-rank order. |
-| `active-skills/` | ~966 skills that were turned on (de-duplicated across repos). Drop into `~/.claude/skills/`. |
+| `.claude/skills/` | ~966 skills that were turned on (de-duplicated across repos). Drop into `~/.claude/skills/`. |
 | `library/` | The full set: all skills from all 100 repos (~9,300 unique, ~19,000 files), organized by `owner_repo/`. |
 
 ## How to use it
 
 ### Turn on the curated active set
 ```bash
-cp -r active-skills/* ~/.claude/skills/
+cp -r .claude/skills/* ~/.claude/skills/
 ```
 
 ### Find and turn on more from the library
